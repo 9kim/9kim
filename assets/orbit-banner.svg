@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-  <title id="t">Kim (@9kim)</title>
+  <title id="t">Myeong hun Kim (@9kim)</title>
   <desc id="d">Two satellites orbiting above the Earth's limb against a starfield.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
@@ -107,7 +107,7 @@
       <text x="72" y="206" font-size="21" fill="#8fc1ff">@9kim</text>
       <text x="72" y="286" xml:space="preserve" font-size="12.5" letter-spacing="1.2" fill="#6f84aa">ALT 550 km  ·  INC 97.6°  ·  PERIOD 95.6 min</text>
     </g>
-    <text x="68" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="1" fill="#f3f7ff">Kim</text>
+    <text x="68" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="0.5" fill="#f3f7ff">Myeong hun Kim</text>
     <text x="72" y="242" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.2" fill="#a9b9d6">SATELLITE SAR  ·  DEEP LEARNING</text>
   </g>
 </svg>
