@@ -10,13 +10,13 @@
 구름이 끼어도, 밤에도 지표를 볼 수 있는 SAR 영상을 신호처리와 딥러닝으로 분석합니다.
 
 <div align="center">
-  <a href="https://commons.wikimedia.org/wiki/File:CAPELLA_C02_SP_CPHD_HH_20210212074546_20210212074612_-_Thumbnail_image.png">
-    <img src="./assets/sar-paris-capella.jpg" width="100%" alt="Capella-2 위성이 촬영한 파리 도심 SAR 영상" />
+  <a href="https://www.iceye.com/newsroom/press-releases/apsi-and-iceye-to-provide-south-korean-new-space-market-with-sar-imaging-solutions">
+    <img src="https://www.iceye.com/hubfs/ICEYE-X2-SAR-Image-Seoul-South-Korea-Feb-2019-1600px-1-1.jpg" width="100%" alt="ICEYE-X2 위성이 촬영한 서울의 SAR 영상" />
   </a>
   <br />
-  <sub>Capella-2 위성이 스포트라이트 모드로 촬영한 파리 도심의 X-band SAR 영상 (2021.02). 가운데 별 모양이 개선문 광장입니다.</sub>
+  <sub>ICEYE-X2 위성이 2019년 2월에 촬영한 서울의 X-band SAR 영상. 가운데를 가로지르는 어두운 띠가 한강입니다.</sub>
   <br />
-  <sub>Image: Capella Space Open Data, CC BY 4.0 (일부를 잘라 내고 대비를 조정함)</sub>
+  <sub>Image © ICEYE</sub>
 </div>
 
 ### 📡 Telemetry
