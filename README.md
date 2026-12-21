@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/orbit-banner.svg" width="100%" alt="Myeong hun Kim (@9kim), a satellite orbiting above the Earth" />
+  <img src="./assets/orbit-banner.svg" width="100%" alt="Myeong-hun Kim (@9kim), a satellite orbiting above the Earth" />
 </div>
 
 <br />
@@ -22,7 +22,7 @@ SAR can see the ground through clouds and at night, and I work on signal process
 ### 📡 Telemetry
 
 <table>
-  <tr><td><b>Name</b></td><td>Myeong hun Kim</td></tr>
+  <tr><td><b>Name</b></td><td>Myeong-hun Kim</td></tr>
   <tr><td><b>Contact</b></td><td><a href="mailto:myeong@soongsil.ac.kr">myeong@soongsil.ac.kr</a></td></tr>
   <tr><td><b>Orbit</b></td><td>Satellite SAR imagery · Remote sensing</td></tr>
   <tr><td><b>Payload</b></td><td>Signal processing · SAR-ATR · Deep learning for SAR</td></tr>
@@ -36,7 +36,6 @@ SAR can see the ground through clouds and at night, and I work on signal process
 - **Deep learning for SAR**: target detection and image segmentation in SAR imagery
 - **SAR signal processing**: the signal processing behind SAR image formation and analysis
 - **SAR-ATR**: automatic target recognition in SAR imagery
-- **SAR systems**: performance analysis of small-satellite SAR
 
 ### 🎓 Current Mission · M.S.
 
@@ -76,7 +75,8 @@ I majored in artificial intelligence and worked mainly on computer vision and ex
 **Other**
 
 - LG Aimers (4th cohort), AI education instructor (2024 to 2025)
-- Certifications: Engineer Information Processing (Korea), ADsP
+- Engineer Information Processing (Korea): national technical qualification, Ministry of Science and ICT
+- ADsP, Advanced Data Analytics Semi-Professional (Korea): nationally accredited qualification, Korea Data Agency (K-DATA)
 
 </details>
 
