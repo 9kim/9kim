@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Kim (@9kim)</title>
+  <desc id="d">Two satellites orbiting above the Earth's limb against a starfield.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.55" stop-color="#0a1226"/>
+      <stop offset="1" stop-color="#0d1c3d"/>
+    </linearGradient>
+    <radialGradient id="nebulaA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5b4bd6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#5b4bd6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1fa3c9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#1fa3c9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="earth" gradientUnits="userSpaceOnUse" cx="880" cy="200" r="460">
+      <stop offset="0" stop-color="#2a78d2"/>
+      <stop offset="0.35" stop-color="#144a94"/>
+      <stop offset="0.75" stop-color="#0a2450"/>
+      <stop offset="1" stop-color="#050d22"/>
+    </radialGradient>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="72">
+      <stop offset="0" stop-color="#7fe7ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7fe7ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <clipPath id="globe"><circle cx="1000" cy="540" r="380"/></clipPath>
+    <path id="orbitA" d="M 577.1 386.1 A 450 450 0 0 1 1264.5 175.9"/>
+    <path id="orbitB" d="M 511.4 362.1 A 520 520 0 0 1 1260.0 89.7"/>
+    <g id="sat">
+      <rect x="-12" y="-1" width="24" height="2" fill="#9aa7bd"/>
+      <rect x="-32" y="-7" width="21" height="14" rx="1" fill="#1f5fc4" stroke="#8fc1ff" stroke-width="0.8"/>
+      <path d="M -25 -7 V 7 M -18 -7 V 7 M -32 0 H -11" stroke="#8fc1ff" stroke-width="0.5" opacity="0.7"/>
+      <rect x="11" y="-7" width="21" height="14" rx="1" fill="#1f5fc4" stroke="#8fc1ff" stroke-width="0.8"/>
+      <path d="M 18 -7 V 7 M 25 -7 V 7 M 11 0 H 32" stroke="#8fc1ff" stroke-width="0.5" opacity="0.7"/>
+      <rect x="-8" y="-9" width="16" height="18" rx="2" fill="#e6bd5c" stroke="#fff1bf" stroke-width="0.8"/>
+      <path d="M -8 -3 H 8 M -8 3 H 8" stroke="#b98f33" stroke-width="0.6"/>
+      <path d="M -6 11 Q 0 18 6 11 Z" fill="#e3eaf7"/>
+      <path d="M 0 9 V 12" stroke="#e3eaf7" stroke-width="1.2"/>
+      <path d="M 0 -9 V -14" stroke="#c9d3e6" stroke-width="1"/>
+      <circle cx="0" cy="-15" r="1.6" fill="#ff5d5d">
+        <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <ellipse cx="330" cy="40" rx="420" ry="190" fill="url(#nebulaA)"/>
+    <ellipse cx="720" cy="300" rx="360" ry="170" fill="url(#nebulaB)"/>
+    <circle cx="1008" cy="151" r="1.3" fill="#ffffff" opacity="0.57"><animate attributeName="opacity" values="0.57;0.15;0.57" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="124" cy="302" r="1.0" fill="#ffffff" opacity="0.42"/><circle cx="139" cy="7" r="1.3" fill="#ffffff" opacity="0.80"/><circle cx="241" cy="162" r="1.0" fill="#ffffff" opacity="0.35"/><circle cx="687" cy="27" r="0.8" fill="#ffffff" opacity="0.82"/><circle cx="749" cy="35" r="0.8" fill="#ffffff" opacity="0.84"/><circle cx="284" cy="137" r="0.6" fill="#ffffff" opacity="0.52"/><circle cx="928" cy="90" r="1.3" fill="#ffffff" opacity="0.68"><animate attributeName="opacity" values="0.68;0.15;0.68" dur="4.9s" repeatCount="indefinite"/></circle><circle cx="591" cy="154" r="1.3" fill="#ffffff" opacity="0.82"/><circle cx="587" cy="179" r="0.6" fill="#ffffff" opacity="0.64"/><circle cx="673" cy="111" r="1.3" fill="#ffffff" opacity="0.55"/><circle cx="479" cy="165" r="0.6" fill="#ffffff" opacity="0.85"/><circle cx="367" cy="282" r="0.6" fill="#ffffff" opacity="0.80"/><circle cx="339" cy="29" r="0.6" fill="#ffffff" opacity="0.87"><animate attributeName="opacity" values="0.87;0.15;0.87" dur="5.3s" repeatCount="indefinite"/></circle><circle cx="334" cy="91" r="0.6" fill="#ffffff" opacity="0.47"/><circle cx="337" cy="182" r="0.6" fill="#ffffff" opacity="0.45"/><circle cx="292" cy="103" r="1.0" fill="#ffffff" opacity="0.76"/><circle cx="879" cy="25" r="0.6" fill="#ffffff" opacity="0.84"/><circle cx="152" cy="20" r="0.6" fill="#ffffff" opacity="0.49"/><circle cx="373" cy="262" r="1.3" fill="#ffffff" opacity="0.55"><animate attributeName="opacity" values="0.55;0.15;0.55" dur="4.7s" repeatCount="indefinite"/></circle><circle cx="482" cy="270" r="0.8" fill="#ffffff" opacity="0.42"/><circle cx="1173" cy="175" r="0.6" fill="#ffffff" opacity="0.82"/><circle cx="20" cy="167" r="0.6" fill="#ffffff" opacity="0.81"/><circle cx="60" cy="138" r="0.6" fill="#ffffff" opacity="0.51"/><circle cx="722" cy="3" r="0.6" fill="#ffffff" opacity="0.51"/><circle cx="944" cy="17" r="0.8" fill="#ffffff" opacity="0.83"/><circle cx="18" cy="283" r="1.3" fill="#ffffff" opacity="0.73"/><circle cx="799" cy="158" r="1.3" fill="#ffffff" opacity="0.93"/><circle cx="546" cy="208" r="0.8" fill="#ffffff" opacity="0.80"/><circle cx="848" cy="157" r="0.6" fill="#ffffff" opacity="0.87"/><circle cx="578" cy="72" r="0.6" fill="#ffffff" opacity="0.58"/><circle cx="761" cy="70" r="1.3" fill="#ffffff" opacity="0.74"><animate attributeName="opacity" values="0.74;0.15;0.74" dur="3.8s" repeatCount="indefinite"/></circle><circle cx="1016" cy="31" r="1.0" fill="#ffffff" opacity="0.64"/><circle cx="120" cy="196" r="0.8" fill="#ffffff" opacity="0.55"/><circle cx="309" cy="144" r="1.3" fill="#ffffff" opacity="0.59"/><circle cx="161" cy="260" r="1.0" fill="#ffffff" opacity="0.80"/><circle cx="51" cy="31" r="0.8" fill="#ffffff" opacity="0.57"><animate attributeName="opacity" values="0.57;0.15;0.57" dur="5.0s" repeatCount="indefinite"/></circle><circle cx="463" cy="242" r="0.6" fill="#ffffff" opacity="0.78"/><circle cx="976" cy="73" r="1.3" fill="#ffffff" opacity="0.59"/><circle cx="716" cy="167" r="1.0" fill="#ffffff" opacity="0.63"/><circle cx="420" cy="234" r="0.8" fill="#ffffff" opacity="0.48"/><circle cx="156" cy="117" r="0.8" fill="#ffffff" opacity="0.88"/><circle cx="411" cy="129" r="1.3" fill="#ffffff" opacity="0.62"/><circle cx="487" cy="47" r="0.6" fill="#ffffff" opacity="0.36"><animate attributeName="opacity" values="0.36;0.15;0.36" dur="3.5s" repeatCount="indefinite"/></circle><circle cx="426" cy="245" r="0.8" fill="#ffffff" opacity="0.74"/><circle cx="79" cy="165" r="0.6" fill="#ffffff" opacity="0.92"/><circle cx="50" cy="216" r="1.3" fill="#ffffff" opacity="0.94"/><circle cx="813" cy="147" r="1.0" fill="#ffffff" opacity="0.68"/><circle cx="445" cy="129" r="0.8" fill="#ffffff" opacity="0.61"/><circle cx="19" cy="198" r="1.3" fill="#ffffff" opacity="0.71"/><circle cx="929" cy="30" r="0.6" fill="#ffffff" opacity="0.36"/><circle cx="234" cy="275" r="1.3" fill="#ffffff" opacity="0.77"><animate attributeName="opacity" values="0.77;0.15;0.77" dur="3.9s" repeatCount="indefinite"/></circle><circle cx="1141" cy="6" r="0.8" fill="#ffffff" opacity="0.66"/><circle cx="935" cy="43" r="0.6" fill="#ffffff" opacity="0.85"/><circle cx="709" cy="190" r="0.6" fill="#ffffff" opacity="0.89"/><circle cx="183" cy="253" r="0.6" fill="#ffffff" opacity="0.70"/><circle cx="245" cy="101" r="0.6" fill="#ffffff" opacity="0.79"/><circle cx="578" cy="292" r="0.6" fill="#ffffff" opacity="0.78"/><circle cx="54" cy="55" r="1.3" fill="#ffffff" opacity="0.39"><animate attributeName="opacity" values="0.39;0.15;0.39" dur="4.5s" repeatCount="indefinite"/></circle><circle cx="352" cy="184" r="0.6" fill="#ffffff" opacity="0.54"/><circle cx="342" cy="167" r="1.0" fill="#ffffff" opacity="0.88"/><circle cx="1039" cy="54" r="1.3" fill="#ffffff" opacity="0.49"/><circle cx="638" cy="270" r="0.8" fill="#ffffff" opacity="0.80"/><circle cx="534" cy="278" r="0.6" fill="#ffffff" opacity="0.82"><animate attributeName="opacity" values="0.82;0.15;0.82" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="423" cy="211" r="1.3" fill="#ffffff" opacity="0.36"/><circle cx="597" cy="221" r="0.6" fill="#ffffff" opacity="0.46"/><circle cx="143" cy="263" r="1.3" fill="#ffffff" opacity="0.41"/><circle cx="308" cy="190" r="1.3" fill="#ffffff" opacity="0.64"/><circle cx="113" cy="68" r="0.6" fill="#ffffff" opacity="0.43"/><circle cx="838" cy="34" r="0.6" fill="#ffffff" opacity="0.46"><animate attributeName="opacity" values="0.46;0.15;0.46" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="466" cy="47" r="0.6" fill="#ffffff" opacity="0.49"/><circle cx="663" cy="220" r="0.8" fill="#ffffff" opacity="0.63"/><circle cx="602" cy="78" r="0.8" fill="#ffffff" opacity="0.95"/><circle cx="620" cy="173" r="0.8" fill="#ffffff" opacity="0.49"/><circle cx="643" cy="306" r="0.8" fill="#ffffff" opacity="0.79"/><circle cx="821" cy="196" r="0.6" fill="#ffffff" opacity="0.80"><animate attributeName="opacity" values="0.80;0.15;0.80" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="246" cy="20" r="0.6" fill="#ffffff" opacity="0.64"/><circle cx="699" cy="221" r="0.6" fill="#ffffff" opacity="0.63"/><circle cx="277" cy="33" r="0.8" fill="#ffffff" opacity="0.73"/>
+
+    <!-- orbits -->
+    <circle cx="1000" cy="540" r="450" fill="none" stroke="#7fb4ff" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 7"/>
+    <circle cx="1000" cy="540" r="520" fill="none" stroke="#7fb4ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="1 9"/>
+
+    <!-- Earth -->
+    <circle cx="1000" cy="540" r="385" fill="none" stroke="#4fc3ff" stroke-width="12" opacity="0.5" filter="url(#glow)"/>
+    <circle cx="1000" cy="540" r="380" fill="url(#earth)"/>
+    <g clip-path="url(#globe)">
+      <g fill="#3fd0b0" opacity="0.16"><ellipse cx="880" cy="250" rx="70" ry="26" transform="rotate(-18 880 250)"/><ellipse cx="1010" cy="215" rx="90" ry="22" transform="rotate(6 1010 215)"/><ellipse cx="1120" cy="270" rx="60" ry="24" transform="rotate(24 1120 270)"/><ellipse cx="940" cy="310" rx="50" ry="16" transform="rotate(-8 940 310)"/><ellipse cx="1075" cy="190" rx="38" ry="10" transform="rotate(14 1075 190)"/></g>
+      <circle cx="1089" cy="212" r="0.9" fill="#ffd98a" opacity="0.59"/><circle cx="843" cy="240" r="0.9" fill="#ffd98a" opacity="0.69"/><circle cx="964" cy="307" r="0.9" fill="#ffd98a" opacity="0.84"/><circle cx="878" cy="288" r="0.9" fill="#ffd98a" opacity="0.44"/><circle cx="995" cy="219" r="0.9" fill="#ffd98a" opacity="0.81"/><circle cx="1057" cy="274" r="0.9" fill="#ffd98a" opacity="0.53"/><circle cx="1004" cy="284" r="0.9" fill="#ffd98a" opacity="0.83"/><circle cx="1066" cy="243" r="0.9" fill="#ffd98a" opacity="0.43"/><circle cx="911" cy="312" r="0.9" fill="#ffd98a" opacity="0.43"/><circle cx="956" cy="189" r="0.9" fill="#ffd98a" opacity="0.71"/><circle cx="895" cy="268" r="0.9" fill="#ffd98a" opacity="0.89"/><circle cx="1049" cy="312" r="0.9" fill="#ffd98a" opacity="0.69"/><circle cx="976" cy="284" r="0.9" fill="#ffd98a" opacity="0.44"/><circle cx="949" cy="282" r="0.9" fill="#ffd98a" opacity="0.47"/><circle cx="784" cy="249" r="0.9" fill="#ffd98a" opacity="0.48"/><circle cx="1152" cy="247" r="0.9" fill="#ffd98a" opacity="0.64"/><circle cx="821" cy="263" r="0.9" fill="#ffd98a" opacity="0.84"/><circle cx="1128" cy="266" r="0.9" fill="#ffd98a" opacity="0.82"/><circle cx="1135" cy="248" r="0.9" fill="#ffd98a" opacity="0.67"/><circle cx="952" cy="239" r="0.9" fill="#ffd98a" opacity="0.60"/><circle cx="885" cy="274" r="0.9" fill="#ffd98a" opacity="0.71"/><circle cx="876" cy="254" r="0.9" fill="#ffd98a" opacity="0.54"/><circle cx="815" cy="227" r="0.9" fill="#ffd98a" opacity="0.52"/><circle cx="1073" cy="280" r="0.9" fill="#ffd98a" opacity="0.65"/><circle cx="966" cy="176" r="0.9" fill="#ffd98a" opacity="0.75"/>
+    </g>
+    <circle cx="1000" cy="540" r="380" fill="none" stroke="#8fdcff" stroke-opacity="0.75" stroke-width="1.2"/>
+
+    <!-- ground station -->
+    <g transform="translate(851.5 190.2)">
+      <circle r="3" fill="none" stroke="#7ee0a1" stroke-width="1.2">
+        <animate attributeName="r" values="3;26" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="3" fill="none" stroke="#7ee0a1" stroke-width="1.2">
+        <animate attributeName="r" values="3;26" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.6" fill="#7ee0a1"/>
+    </g>
+
+    <!-- satellites -->
+    <g>
+      <path d="M 0 12 L -16 72 L 16 72 Z" fill="url(#beam)">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+      <use xlink:href="#sat" href="#sat"/>
+      <animateMotion dur="16s" repeatCount="indefinite" rotate="auto">
+        <mpath xlink:href="#orbitA" href="#orbitA"/>
+      </animateMotion>
+    </g>
+    <g>
+      <g transform="scale(0.55)"><use xlink:href="#sat" href="#sat"/></g>
+      <animateMotion dur="27s" begin="-9s" repeatCount="indefinite" rotate="auto">
+        <mpath xlink:href="#orbitB" href="#orbitB"/>
+      </animateMotion>
+    </g>
+
+    <!-- text -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">
+      <circle cx="76" cy="83" r="4" fill="#7ee0a1">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="90" y="88" font-size="13" letter-spacing="2.5" fill="#7ee0a1">SIGNAL ACQUIRED · LEO</text>
+      <text x="72" y="206" font-size="21" fill="#8fc1ff">@9kim</text>
+      <text x="72" y="286" xml:space="preserve" font-size="12.5" letter-spacing="1.2" fill="#6f84aa">ALT 550 km  ·  INC 97.6°  ·  PERIOD 95.6 min</text>
+    </g>
+    <text x="68" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="1" fill="#f3f7ff">Kim</text>
+    <text x="72" y="242" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.2" fill="#a9b9d6">SPACE INDUSTRY  ·  SATELLITES  ·  PYTHON</text>
+  </g>
+</svg>
