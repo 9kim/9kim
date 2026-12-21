@@ -7,7 +7,7 @@
 ### 🛰️ Mission Brief
 
 I'm a master's student with a strong interest in satellite **SAR (Synthetic Aperture Radar) imagery**.
-SAR can see the ground through clouds and at night, and I analyze its images with signal processing and deep learning.
+SAR can see the ground through clouds and at night, and I work on signal processing and deep learning for SAR.
 
 <div align="center">
   <a href="https://www.iceye.com/newsroom/press-releases/apsi-and-iceye-to-provide-south-korean-new-space-market-with-sar-imaging-solutions">
@@ -25,22 +25,23 @@ SAR can see the ground through clouds and at night, and I analyze its images wit
   <tr><td><b>Name</b></td><td>Myeong hun Kim</td></tr>
   <tr><td><b>Contact</b></td><td><a href="mailto:myeong@soongsil.ac.kr">myeong@soongsil.ac.kr</a></td></tr>
   <tr><td><b>Orbit</b></td><td>Satellite SAR imagery · Remote sensing</td></tr>
-  <tr><td><b>Payload</b></td><td>Signal processing · SAR-ATR · Deep learning</td></tr>
-  <tr><td><b>Ground Station</b></td><td>MERIT Lab, Soongsil University Graduate School · M.S. student</td></tr>
+  <tr><td><b>Payload</b></td><td>Signal processing · SAR-ATR · Deep learning for SAR</td></tr>
+  <tr><td><b>Ground Station</b></td><td>Soongsil University, Seoul</td></tr>
+  <tr><td><b>Major</b></td><td>Intelligent Semiconductors</td></tr>
   <tr><td><b>Status</b></td><td>🟢 Nominal</td></tr>
 </table>
 
 ### 🔭 SAR Focus
 
-- **SAR image analysis**: deep learning based target detection and image segmentation
+- **Deep learning for SAR**: target detection and image segmentation in SAR imagery
 - **SAR signal processing**: the signal processing behind SAR image formation and analysis
 - **SAR-ATR**: automatic target recognition in SAR imagery
 - **SAR systems**: performance analysis of small-satellite SAR
 
 ### 🎓 Current Mission · M.S.
 
-- Department of Intelligent Semiconductors, Soongsil University Graduate School, MERIT Lab (Microwave & Radar Institute of Technology), since Sep 2026
-- Research area: Satellite SAR (Signal processing, SAR-ATR, Deep learning)
+- Department of Intelligent Semiconductors, Soongsil University, Seoul, MERIT Lab (Microwave & Radar Institute of Technology), since Sep 2026
+- Research area: Satellite SAR (Signal processing, SAR-ATR, Deep learning for SAR)
 
 ### 🧪 Previous Missions · Undergraduate
 
@@ -69,6 +70,7 @@ I majored in artificial intelligence and worked mainly on computer vision and ex
 
 - Outstanding Poster Award, Society for Computational Design and Engineering (Korea), Summer Conference 2024
 - Innovation Award (6th place nationwide), International University Student EV Autonomous Driving Competition 2024
+- Grand Prize (1st in the province), Jeju Regional Innovation Platform Intelligent Service Competition 2024
 - Excellence Award (AI track), IoT Convergence University Competition 2025
 
 **Other**
@@ -80,7 +82,7 @@ I majored in artificial intelligence and worked mainly on computer vision and ex
 
 ### 🧰 Toolbox
 
-`Python` `C++` `OpenCV` `YOLO` `MediaPipe` `NumPy` `Pandas` `Django` `Streamlit`
+`MATLAB` `PyTorch` `TensorFlow` `Python` `C/C++`
 
 ### 📂 Launch Log
 
